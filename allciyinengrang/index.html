@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>all瓷异能_瓷异能装备与角色设定_陶瓷异能世界观社区</title>
+<meta name="description" content="all瓷异能是陶瓷异能主题的创作与装备社区，提供瓷异能角色设定、陶瓷异能装备图鉴、能力评级与同人资讯，欢迎创作者加入交流。">
+<meta name="keywords" content="all瓷异能,瓷异能,陶瓷异能,瓷异能装备,瓷异能角色">
+<link rel="canonical" href="https://example.com/all-ci-yi-neng">
+<meta property="og:title" content="all瓷异能_瓷异能装备与角色设定_陶瓷异能世界观社区">
+<meta property="og:description" content="all瓷异能社区：陶瓷异能角色设定、装备图鉴、能力评级与同人资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "all瓷异能",
+  "url": "https://example.com/all-ci-yi-neng",
+  "description": "all瓷异能为陶瓷异能主题创作社区，包含瓷异能角色设定、陶瓷异能装备图鉴、能力评级与资讯内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "all瓷异能",
+    "url": "https://example.com"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2b6d8f;
+  --brand-dark:#1f4f6a;
+  --brand-light:#e6f1f6;
+  --accent:#c25a3c;
+  --accent-soft:#f7e6df;
+  --ink:#1c2830;
+  --ink-soft:#48596a;
+  --line:#d5e0e8;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(31,79,106,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;z-index:999;border-radius:0 0 8px 0}
+.skip-link:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,250,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#8fc4da,#2b6d8f 62%,#1f4f6a);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.5);
+  flex:none;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;line-height:1;
+}
+.nav-toggle:hover{background:var(--brand-light)}
+.site-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.52rem .78rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+.search-bar{display:flex;gap:.4rem;align-items:center}
+.search-bar input{
+  width:12rem;max-width:42vw;padding:.48rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;background:var(--card);color:var(--ink);
+}
+.search-bar input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light)}
+.search-bar button{
+  padding:.48rem .85rem;border:none;border-radius:10px;background:var(--brand);color:#fff;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.search-bar button:hover{background:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#1f4f6a 0%,#2b6d8f 48%,#3d8aa8 100%);
+  color:#fff;padding:4.5rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(255,255,255,.22),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.24;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffe2c9}
+.hero p{margin:0 0 1.6rem;color:#dceaf2;font-size:1.02rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#a8472c;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(194,90,60,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div{border-left:2px solid rgba(255,255,255,.45);padding-left:.9rem}
+.hero-stats strong{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#c9dfe9}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.35);
+  box-shadow:0 22px 48px rgba(9,32,46,.35);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.78rem;padding:.55rem .9rem;background:rgba(12,38,52,.6);color:#d7edf5}
+
+/* Sections */
+.section{padding:3.6rem 0}
+.section:nth-of-type(even){background:#eef4f8}
+.section-head{margin-bottom:1.9rem;max-width:52rem}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .5rem;color:var(--brand-dark);line-height:1.3}
+.section-head h2::after{content:"";display:block;width:3.2rem;height:3px;background:var(--accent);border-radius:2px;margin-top:.6rem}
+.section-head p{margin:.7rem 0 0;color:var(--ink-soft)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin-bottom:.35rem}
+
+/* Feature cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16.5rem,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.35rem 1.2rem;
+  box-shadow:0 2px 10px rgba(31,79,106,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b6d2e0}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--brand-dark)}
+.card p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.card .tag-row{margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.76rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid #c6dce8;
+}
+.tag.accent{background:var(--accent-soft);color:#a8472c;border-color:#e9cbc0}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar .label{font-size:.85rem;color:var(--ink-soft);font-weight:700}
+.chip{
+  padding:.36rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  font-size:.85rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-status{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;min-height:1.4em}
+.link-copy{
+  margin-left:auto;border:none;background:var(--brand-light);color:var(--brand-dark);font-weight:700;
+  padding:.4rem .9rem;border-radius:999px;font-size:.83rem;cursor:pointer;
+}
+.link-copy:hover{background:#d3e6ef}
+
+/* Article list */
+.post-list{display:grid;gap:1rem}
+.post{
+  display:grid;grid-template-columns:9.5rem 1fr;gap:1.2rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:box-shadow .22s,transform .22s,border-color .22s;
+}
+.post:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#b6d2e0}
+.post-thumb img{width:100%;height:100%;object-fit:cover;min-height:8.6rem}
+.post-body{padding:1.05rem 1.2rem 1.05rem 0}
+.post-body h3{margin:.15rem 0 .45rem;font-size:1.05rem;line-height:1.45}
+.post-body h3 a{color:var(--brand-dark)}
+.post-meta{font-size:.79rem;color:#7b8b98;display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:.4rem}
+.post-body p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.post-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.85rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.8rem;font-weight:700;
+  color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:#e2bcae;color:#a8472c}
+.act.like[aria-pressed="true"]{background:var(--brand-light);border-color:#a9cde0;color:var(--brand-dark)}
+.empty-note{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:var(--card)}
+.empty-note.show{display:block}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.1rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#b6d2e0;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;font-weight:700;color:var(--brand-dark);padding:.85rem 0;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--accent);line-height:1;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 1rem;font-size:.93rem;color:var(--ink-soft)}
+
+/* About split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figcaption{font-size:.8rem;color:var(--ink-soft);padding:.6rem .8rem;background:#fff}
+.split h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand-dark);margin:.2rem 0 .8rem}
+.split p{color:var(--ink-soft);font-size:.96rem}
+.fact-list{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.6rem}
+.fact-list li{position:relative;padding-left:1.5rem;font-size:.93rem;color:var(--ink-soft)}
+.fact-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;border-radius:50%;background:var(--accent);
+}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#1f4f6a,#2b6d8f);color:#fff;border-radius:18px;
+  padding:2.4rem 1.8rem;display:flex;flex-wrap:wrap;gap:1.6rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-band p{margin:0;color:#d5e7f0;font-size:.95rem;max-width:34rem}
+.cta-band .btn-primary:hover{box-shadow:0 8px 20px rgba(0,0,0,.28)}
+
+/* Newsletter */
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.subscribe input{
+  flex:1 1 14rem;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);font-size:.93rem;background:#fff;color:var(--ink);
+}
+.subscribe input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light)}
+.subscribe button{
+  padding:.65rem 1.3rem;border:none;border-radius:10px;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;font-size:.93rem;
+}
+.subscribe button:hover{background:var(--brand-dark)}
+.form-note{font-size:.82rem;color:var(--ink-soft);margin:.6rem 0 0;min-height:1.3em}
+
+/* Footer */
+.site-footer{background:#16394c;color:#c2d9e4;padding:3rem 0 1.4rem;margin-top:3.6rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .7rem;color:#aecbda}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c2d9e4;font-size:.88rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:#ffe2c9}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9fbdcd;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#16394c;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);z-index:200;transition:transform .3s ease;white-space:nowrap;max-width:88vw;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,30,42,.55);display:none;align-items:center;justify-content:center;z-index:210;padding:1rem;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;padding:1.6rem;width:min(30rem,94vw);box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border-top:5px solid var(--accent);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);font-size:1.12rem}
+.modal p{margin:0 0 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.modal .btn{padding:.55rem 1.2rem;font-size:.9rem}
+.btn-plain{background:var(--brand-light);color:var(--brand-dark)}
+.btn-plain:hover{background:#d3e6ef}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(31,79,106,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .post{grid-template-columns:7.5rem 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;box-shadow:0 14px 28px rgba(31,79,106,.14)}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.7rem .8rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .search-bar{order:3;width:100%}
+  .search-bar input{flex:1;width:auto;max-width:none}
+  .hero{padding:3rem 0 2.6rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.25rem}
+  .section{padding:2.6rem 0}
+  .post{grid-template-columns:1fr}
+  .post-thumb img{height:12rem}
+  .post-body{padding:0 1.1rem 1.1rem}
+  .cta-band{padding:1.8rem 1.3rem;flex-direction:column;align-items:flex-start;text-align:left}
+  .footer-grid{grid-template-columns:1fr}
+  .link-copy{margin-left:0}
+}
+@media (max-width:420px){
+  .logo{font-size:1.08rem}
+  .btn{padding:.62rem 1.15rem;font-size:.9rem}
+  .card{padding:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="all瓷异能 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>all瓷异能</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" data-nav>世界观</a></li>
+        <li><a href="#system" data-nav>异能体系</a></li>
+        <li><a href="#gear" data-nav>装备图鉴</a></li>
+        <li><a href="#journal" data-nav>创作日志</a></li>
+        <li><a href="#faq" data-nav>常见问答</a></li>
+        <li><a href="#join" data-nav>加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="search-bar" role="search">
+      <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索瓷异能内容</label>
+      <input id="siteSearch" type="search" placeholder="搜索角色 / 装备 / 设定…" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">陶瓷异能创作社区</span>
+        <h1 id="heroTitle">all瓷异能：让<em>瓷</em>与<em>异能</em>在设定中呼吸</h1>
+        <p>all瓷异能是一个围绕陶瓷工艺与异能幻想展开的开放式创作空间。我们记录釉色如何承载力量、胎体如何分级、窑变如何成为能力跃迁的契机，也为每一位创作者提供可复用的瓷异能角色设定、装备档案与叙事模板。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gear">浏览装备图鉴</a>
+          <a class="btn btn-ghost" href="#join">提交我的设定</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>126</strong><span>已收录瓷异能角色</span></div>
+          <div><strong>48</strong><span>陶瓷异能装备条目</span></div>
+          <div><strong>9</strong><span>釉系能力分类</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=900&q=70" alt="陶艺工作台上摆放的青白釉瓷杯与釉料，象征瓷异能设定中的釉色能力" loading="eager" width="900" height="675">
+        <figcaption>釉色是瓷异能的第一语言：青白、天青、霁红，各自对应不同的能量走向。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">About the World</span>
+        <h2 id="aboutTitle">all瓷异能的世界观底色</h2>
+        <p>在这个虚构体系里，瓷不再是易碎的代名词，而是一种可被反复煅烧、重新定义的力量载体。每一次入窑，都是对角色意志的重新校准。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal">
+          <span class="eyebrow">胎体</span>
+          <h3>胎体即根基</h3>
+          <p>瓷异能的强度首先取决于角色的“胎体”纯度。高岭土比例、练泥时长与陈腐工艺，在设定中转化为稳定度与承压上限两项显性指标，决定了角色能否承受高阶釉系的负荷。</p>
+          <div class="tag-row"><span class="tag">胎体纯度</span><span class="tag">承压上限</span></div>
+        </article>
+        <article class="card reveal">
+          <span class="eyebrow">釉色</span>
+          <h3>釉色即语言</h3>
+          <p>青釉偏静、红釉偏烈、彩釉偏变，釉色在瓷异能体系中承担能力属性的表达。创作者可以用同一角色在不同阶段的釉色变化，讲清楚他的心境转折与力量走向。</p>
+          <div class="tag-row"><span class="tag accent">釉系分类</span><span class="tag">能力表达</span></div>
+        </article>
+        <article class="card reveal">
+          <span class="eyebrow">窑变</span>
+          <h3>窑变即跃迁</h3>
+          <p>窑变是瓷异能中最富戏剧性的节点：温度、气氛与时间共同作用，让角色获得不可复制的突发能力。它既可能是惊喜，也可能是代价，这也是设定中最适合承载冲突的位置。</p>
+          <div class="tag-row"><span class="tag">突发能力</span><span class="tag accent">冲突设计</span></div>
+        </article>
+        <article class="card reveal">
+          <span class="eyebrow">开片</span>
+          <h3>开片即叙事纹理</h3>
+          <p>细密的开片纹在瓷异能设定里被视为成长痕迹。纹路越多，说明角色经历过的重烧越多。许多创作者会用开片记录角色年表，让外观与经历直接对应。</p>
+          <div class="tag-row"><span class="tag">成长年表</span><span class="tag">外观对应</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="system" aria-labelledby="systemTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Power System</span>
+        <h2 id="systemTitle">瓷异能能力评级与观感准则</h2>
+        <p>为了让不同创作者的瓷异能设定能够被横向比较，我们整理了一套轻量评级方法。它不规定强弱，只提供描述坐标，方便角色之间形成可信的对照关系。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal">
+          <h3>一级 · 素坯感知</h3>
+          <p>角色能够感知未烧制坯体的湿度与密度变化，用于预警结构风险。这一级别力量克制，偏向辅助与判断，适合作为成长叙事的起点。</p>
+          <div class="tag-row"><span class="tag">辅助型</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>二级 · 釉面凝形</h3>
+          <p>可在短时间内让釉层凝固成薄壳，形成防护或剪裁工具。釉面凝形的观赏性来自釉光流转的过程，写作时建议放慢镜头，交代温度与手部动作。</p>
+          <div class="tag-row"><span class="tag">防护型</span><span class="tag accent">过程描写</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>三级 · 开片共振</h3>
+          <p>角色与外物表面的裂纹建立共振，藉此传递信息或削弱结构。开片共振在群像叙事里很有用，可作为队伍之间的暗号系统与战术协同基础。</p>
+          <div class="tag-row"><span class="tag">协同型</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>四级 · 窑火重构</h3>
+          <p>以自身为窑，对已破碎的器物进行限域重烧。这是高消耗能力，需要清晰的代价说明，否则容易失控。建议用冷却时长与釉料损耗作为代价锚点。</p>
+          <div class="tag-row"><span class="tag accent">高消耗</span><span class="tag">代价锚点</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>五级 · 霁色覆盖</h3>
+          <p>以特定釉色覆盖环境，短暂改写区域内物体的表面性质。霁色覆盖是瓷异能体系里最接近“领域”的能力，适合安排在故事高潮，用一次性的环境变化留下记忆点。</p>
+          <div class="tag-row"><span class="tag">领域型</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>评测建议</h3>
+          <p>评级只是坐标，不是排名。我们在社区中鼓励创作者在同一角色身上呈现跨级波动，让能力随情境变化，而不是把等级当成静止的标签。</p>
+          <div class="tag-row"><span class="tag">创作方法</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gear" aria-labelledby="gearTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Gear Index</span>
+        <h2 id="gearTitle">陶瓷异能装备图鉴与角色速览</h2>
+        <p>下方条目按釉系筛选。点击标签可以即时过滤，点击“复制链接”可得到当前条目的直达地址，方便与同伴讨论瓷异能装备细节。</p>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="按釉系筛选装备与角色">
+        <span class="label">釉系筛选：</span>
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" class="chip" data-filter="青釉" aria-pressed="false">青釉</button>
+        <button type="button" class="chip" data-filter="红釉" aria-pressed="false">红釉</button>
+        <button type="button" class="chip" data-filter="彩釉" aria-pressed="false">彩釉</button>
+        <button type="button" class="chip" data-filter="素坯" aria-pressed="false">素坯</button>
+        <button type="button" class="link-copy" id="copyLink">复制本页链接</button>
+      </div>
+      <p class="filter-status" id="filterStatus" role="status" aria-live="polite">当前显示全部条目。</p>
+
+      <div class="card-grid" id="gearGrid">
+        <article class="card gear-item" data-tag="青釉" data-title="影青薄胎杯">
+          <h3>影青薄胎杯</h3>
+          <p>胎薄如纸，透光成影。作为瓷异能的传导器，它能将使用者的釉系能力放大一层，但持续输出会导致杯壁开片，需要赛后重新煅烧修复。</p>
+          <div class="tag-row"><span class="tag">青釉</span><span class="tag accent">增幅</span></div>
+        </article>
+        <article class="card gear-item" data-tag="红釉" data-title="祭红釉面盾">
+          <h3>祭红釉面盾</h3>
+          <p>以铜红釉烧成的弧面盾，吸热能力强，适合承接高强度冲击。釉面在受击后会由暗红转为鲜红，成为判断剩余承受力的直观信号。</p>
+          <div class="tag-row"><span class="tag">红釉</span><span class="tag">防御</span></div>
+        </article>
+        <article class="card gear-item" data-tag="彩釉" data-title="斗彩环">
+          <h3>斗彩环</h3>
+          <p>多种釉彩分区绘制的腕环，可按色区切换不同属性。适合多面手角色，但每次切换都要短暂停顿，是很好的战前准备节点描写素材。</p>
+          <div class="tag-row"><span class="tag">彩釉</span><span class="tag accent">多属性</span></div>
+        </article>
+        <article class="card gear-item" data-tag="素坯" data-title="粗胎训练盏">
+          <h3>粗胎训练盏</h3>
+          <p>未经施釉的练习器皿，粗糙易裂，却最贴近真实手感。社区新成员常用它练习控温，评估自己与瓷异能之间的契合度。</p>
+          <div class="tag-row"><span class="tag">素坯</span><span class="tag">入门</span></div>
+        </article>
+        <article class="card gear-item" data-tag="青釉" data-title="天青长瓶">
+          <h3>天青长瓶</h3>
+          <p>细长瓶颈适合凝聚气息，常见于需要长时间续航的设定。描摹它的共点，建议从釉层开片走向入手，纹路走向往往暗示使用者的动作习惯。</p>
+          <div class="tag-row"><span class="tag">青釉</span><span class="tag">续航</span></div>
+        </article>
+        <article class="card gear-item" data-tag="红釉" data-title="郎窑瓶">
+          <h3>郎窑瓶</h3>
+          <p>高温还原气氛下烧成的深红器物，瓶身常带自然流淌的釉痕。在瓷异能角色设定中，它常作为爆发前的情绪外化物件。</p>
+          <div class="tag-row"><span class="tag">红釉</span><span class="tag accent">爆发</span></div>
+        </article>
+        <article class="card gear-item" data-tag="彩釉" data-title="釉里红笔洗">
+          <h3>釉里红笔洗</h3>
+          <p>以釉里红点绘纹样的笔洗，既是工具也是媒介。设定中常被角色用来记录临场判断，注水的深浅变化可与能力冷却进度对应。</p>
+          <div class="tag-row"><span class="tag">彩釉</span><span class="tag">媒介</span></div>
+        </article>
+        <article class="card gear-item" data-tag="素坯" data-title="匣钵护具">
+          <h3>匣钵护具</h3>
+          <p>以耐火匣钵改造的护具，耐火却不抗打击。它的名字来自真实窑具，在瓷异能设定里承担“以牺牲换取缓冲”的战术角色。</p>
+          <div class="tag-row"><span class="tag">素坯</span><span class="tag accent">缓冲</span></div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的条目，试试切换其他釉系标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="journal" aria-labelledby="journalTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Journal</span>
+        <h2 id="journalTitle">瓷异能创作日志与社区动态</h2>
+        <p>这里记录社区创作者关于瓷异能角色、陶瓷异能装备与叙事技巧的讨论笔记。点赞与收藏会即时保存当前页面的状态，方便你回到读过的条目。</p>
+      </div>
+      <div class="post-list">
+
+        <article class="post" data-post="1">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=420&q=70" alt="釉料碗与陶艺工具并排摆放，用于说明瓷异能装备的胎釉搭配方法" loading="lazy" width="420" height="320">
+          </div>
+          <div class="post-body">
+            <p class="post-meta"><time datetime="2026-11-28">2026-11-28</time><span>栏目：装备研究</span><span>作者：砚青</span></p>
+            <h3><a href="#journal">胎釉搭配的三个常见误区：从瓷异能装备说起</a></h3>
+            <p>很多新加入的创作者会给角色堆叠高釉系装备，却忽略胎体承压的边界。本文用三组对照案例说明：薄胎配重釉、粗胎配薄釉、分段施釉分别会带来怎样的表现差异，以及如何把这些差异写进战斗节奏里。</p>
+            <div class="post-actions">
+              <button type="button" class="act like" data-like="1" aria-pressed="false">赞 <span class="count">72</span></button>
+              <button type="button" class="act fav" data-fav="1" aria-pressed="false">收藏</button>
+              <button type="button" class="act share" data-share="1">分享提示</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-post="2">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=420&q=70" alt="瓷质器物表面的细密开片纹路，对应瓷异能设定中的开片共振能力" loading="lazy" width="420" height="320">
+          </div>
+          <div class="post-body">
+            <p class="post-meta"><time datetime="2026-11-19">2026-11-19</time><span>栏目：能力解析</span><span>作者：南窑</span></p>
+            <h3><a href="#journal">开片共振怎么写才有张力？</a></h3>
+            <p>开片共振常被写成“听裂纹就知道敌人位置”，容易流于工具化。本文换个角度：让开片成为角色之间的私密语言，纹路走向、密度变化都是只有同伴才能读懂的信息，于是能力本身也承载了关系。</p>
+            <div class="post-actions">
+              <button type="button" class="act like" data-like="2" aria-pressed="false">赞 <span class="count">58</span></button>
+              <button type="button" class="act fav" data-fav="2" aria-pressed="false">收藏</button>
+              <button type="button" class="act share" data-share="2">分享提示</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-post="3">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=420&q=70" alt="陶轮上正在成型的器皿，呈现素坯阶段的手工质感" loading="lazy" width="420" height="320">
+          </div>
+          <div class="post-body">
+            <p class="post-meta"><time datetime="2026-11-06">2026-11-06</time><span>栏目：角色档案</span><span>作者：迟釉</span></p>
+            <h3><a href="#journal">角色档案：一个总在重烧自己的素坯少年</a></h3>
+            <p>他坚持不施釉，认为粗糙的胎面才能准确传导力量。这个设定带来两个好处：一是能力上限清晰，二是每次失败都留下可见伤痕。作者分享如何用一次失败的窑火重构，完成角色弧线的关键转折。</p>
+            <div class="post-actions">
+              <button type="button" class="act like" data-like="3" aria-pressed="false">赞 <span class="count">41</span></button>
+              <button type="button" class="act fav" data-fav="3" aria-pressed="false">收藏</button>
+              <button type="button" class="act share" data-share="3">分享提示</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-post="4">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1573035609935-624f8d5a1c90?auto=format&fit=crop&w=420&q=70" alt="窑炉内部升温时的橘红色火光，呼应瓷异能中的窑变跃迁" loading="lazy" width="420" height="320">
+          </div>
+          <div class="post-body">
+            <p class="post-meta"><time datetime="2026-10-24">2026-10-24</time><span>栏目：社区动态</span><span>作者：窑口小编</span></p>
+            <h3><a href="#journal">窑变主题征稿结果与观察报告</a></h3>
+            <p>本次围绕窑变跃迁的征稿共收到百余份瓷异能设定，共性问题是代价描写过轻。观察报告整理了三种可复用的代价写法：时间成本、结构损耗与记忆缺口，并附有评审侧重点说明。</p>
+            <div class="post-actions">
+              <button type="button" class="act like" data-like="4" aria-pressed="false">赞 <span class="count">36</span></button>
+              <button type="button" class="act fav" data-fav="4" aria-pressed="false">收藏</button>
+              <button type="button" class="act share" data-share="4">分享提示</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="postEmpty">没有匹配“<span id="kwEcho"></span>”的创作日志，试试搜索“釉色”“窑变”或“装备”。</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于 all瓷异能的常见问答</h2>
+        <p>新成员最常提出的几个问题，答案会随社区规则更新而调整。</p>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>瓷异能设定需要遵守现实陶艺参数吗？</summary>
+          <p>不必完全贴合，但建议保留最基本的因果：胎体决定承压、釉层决定表达、烧成条件决定结果。有了这三层关系，瓷异能的能力升级与失败就具备了可信度，读者也能明白代价从何而来。</p>
+        </details>
+        <details>
+          <summary>新手应该先写角色设定还是先写装备？</summary>
+          <p>建议先写角色的釉色倾向与一次失败的烧成经历，再从这件器物反推装备需求。这样得出的陶瓷异能装备会带有明确的来历，而不是为了好看而堆叠的名字。</p>
+        </details>
+        <details>
+          <summary>可以投稿原创瓷异能角色吗？</summary>
+          <p>可以。点开页面底部的“提交设定”即可看到投稿说明。我们更看重设定内部的因果关系是否清楚，虚构细节的密度次之。涉及他人原创世界观的内容请先取得许可。</p>
+        </details>
+        <details>
+          <summary>社区条目被引用时需要标注什么？</summary>
+          <p>图鉴条目页提供了“复制本页链接”，把它附在作品中即可。若要取用完整评级表，建议同时注明 all瓷异能社区与对应条目名称，方便其他创作者回溯原始设定。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="split reveal">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=760&q=70" alt="陶艺工作室中晾干的陶瓷器坯，代表 all瓷异能社区收集的素坯阶段设定" loading="lazy" width="760" height="500">
+          <figcaption>社区每周整理一批素坯阶段设定，作为下一轮窑变征稿的基础素材。</figcaption>
+        </figure>
+        <div>
+          <span class="eyebrow">Join Us</span>
+          <h2 id="joinTitle">成为 all瓷异能的共创者</h2>
+          <p>我们相信瓷异能的魅力在于可被不断重写。无论你擅长角色设定、器物设计还是叙事节奏，都可以把草稿丢进社区的窑口里，让它经过他人的火候再回到你手中。</p>
+          <ul class="fact-list">
+            <li>每周发布一份釉系观察笔记，公开本周新增的陶瓷异能装备条目。</li>
+            <li>月度窑变征稿，优秀设定会获得独立档案页与编辑点评。</li>
+            <li>提供可复用的能力评级表与角色年表模板，减少重复劳动。</li>
+            <li>所有投稿均保留作者署名，设定修改权归原作者所有。</li>
+          </ul>
+          <form class="subscribe" id="subscribeForm" novalidate>
+            <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="留下邮箱，接收每周釉系观察笔记" required>
+            <button type="submit">订阅笔记</button>
+          </form>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="行动号召">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div>
+          <h2>把你的瓷异能设定放进窑里</h2>
+          <p>一次说明、一份设定、一条装备线，就能让角色拥有可被反复引用的坐标。我们会在七个工作日内给出可执行的结构反馈。</p>
+        </div>
+        <button type="button" class="btn btn-primary" id="openSubmit">提交设定</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>all瓷异能</h3>
+        <p>围绕陶瓷异能、瓷异能角色与陶瓷异能装备展开的创作社区。我们记录釉色、胎体与窑变的叙事可能，让每一次烧成都留下可读的痕迹。</p>
+        <p>社区更新至 2026 年 12 月，持续收录新的瓷异能设定与图鉴条目。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">世界观底色</a></li>
+          <li><a href="#system">能力评级</a></li>
+          <li><a href="#gear">装备图鉴</a></li>
+          <li><a href="#journal">创作日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#gear">瓷异能装备</a></li>
+          <li><a href="#journal">角色档案</a></li>
+          <li><a href="#faq">新手问答</a></li>
+          <li><a href="#join">投稿说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">订阅观察笔记</a></li>
+          <li><a href="#gear">分享图鉴条目</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 all瓷异能 · 陶瓷异能创作社区</span>
+      <span>釉色与窑火之间，留下可被重读的设定。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">提交瓷异能设定</h3>
+    <p>请准备三件事：角色的釉色倾向、一次失败的烧成经历，以及一件与之对应的陶瓷异能装备。投稿成功后，我们会在七个工作日内回复结构反馈。</p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-plain" id="closeModal">稍后再说</button>
+      <button type="button" class="btn btn-primary" id="confirmModal">我已准备好</button>
+    </div>
+  </div>
+</div>
+
+<button type="button" class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile navigation ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Active nav highlight ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var navObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ navObs.observe(s); });
+  }
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var revObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          revObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold:0.12 });
+    revealEls.forEach(function(el){ revObs.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- Gear filter ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var gearItems = Array.prototype.slice.call(document.querySelectorAll('.gear-item'));
+  var filterStatus = document.getElementById('filterStatus');
+  var emptyNote = document.getElementById('emptyNote');
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var filter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      var shown = 0;
+      gearItems.forEach(function(item){
+        var match = (filter === 'all') || item.getAttribute('data-tag') === filter;
+        item.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      filterStatus.textContent = filter === 'all'
+        ? '当前显示全部条目，共 ' + shown + ' 项。'
+        : '已筛选“' + filter + '”釉系，共 ' + shown + ' 项。';
+      emptyNote.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* ---------- Search: sort/filter journal ---------- */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var postEmpty = document.getElementById('postEmpty');
+  var kwEcho = document.getElementById('kwEcho');
+
+  function runSearch(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    if(!kw){
+      posts.forEach(function(p){ p.style.display = ''; });
+      postEmpty.classList.remove('show');
+      showToast('已恢复显示全部创作日志');
+      return;
+    }
+    var shown = 0;
+    posts.forEach(function(p){
+      var text = p.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      p.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    kwEcho.textContent = kw;
+    postEmpty.classList.toggle('show', shown === 0);
+    document.getElementById('journal').scrollIntoView({ behavior:'smooth', block:'start' });
+    showToast(shown > 0
+      ? '找到 ' + shown + ' 条与“' + kw + '”相关的创作日志'
+      : '未找到“' + kw + '”，请尝试其他关键词');
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      posts.forEach(function(p){ p.style.display = ''; });
+      postEmpty.classList.remove('show');
+    }
+  });
+
+  /* ---------- Likes ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = on ? (n - 1) : (n + 1);
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.firstChild.nodeValue = on ? '赞 ' : '已赞 ';
+      showToast(on ? '已取消点赞' : '已点赞，感谢你的反馈');
+    });
+  });
+
+  /* ---------- Favorites ---------- */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏，便于稍后回读');
+    });
+  });
+
+  /* ---------- Share hint ---------- */
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var post = btn.closest('.post');
+      var title = post ? post.querySelector('h3').textContent : 'all瓷异能';
+      showToast('分享提示：已复制《' + title + '》的标题，可粘贴给同伴');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' - all瓷异能').catch(function(){});
+      }
+    });
+  });
+
+  /* ---------- Copy link ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0] + '#gear';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('已复制图鉴链接，可分享给同伴');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('已选择图鉴地址：' + url);
+    }
+  });
+
+  /* ---------- Subscribe ---------- */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formNote = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formNote.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      formNote.style.color = '#a8472c';
+      emailInput.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，釉系观察笔记会在每周五发送到 ' + v + '。';
+    formNote.style.color = '#1f4f6a';
+    emailInput.value = '';
+    showToast('订阅成功，期待在下一期窑火见');
+  });
+
+  /* ---------- Submit modal ---------- */
+  var modal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeModal = document.getElementById('closeModal');
+  var confirmModal = document.getElementById('confirmModal');
+  function openM(){
+    modal.classList.add('show');
+    confirmModal.focus();
+  }
+  function closeM(){
+    modal.classList.remove('show');
+    openSubmit.focus();
+  }
+  openSubmit.addEventListener('click', openM);
+  closeModal.addEventListener('click', closeM);
+  confirmModal.addEventListener('click', function(){
+    modal.classList.remove('show');
+    showToast('已记录你的投稿意向，请按说明准备瓷异能设定');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeM(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeM();
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
